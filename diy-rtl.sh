@@ -26,3 +26,5 @@ git clone https://github.com/huladabang/luci-theme-maofan /tmp/maofan
 mkdir -p package/maofan
 cp -a /tmp/maofan/packages/* package/maofan/
 
+echo 'src-git rtl9617c_toys https://github.com/crysister/rtl9617c-toys.git;main' >>feeds.conf.default
+
